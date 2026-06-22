@@ -1,4 +1,4 @@
-# ReviewCodeAI Stable v13
+# ReviewCodeAI 
 # ReviewCodeAI
 
 ReviewCodeAI is a local full-stack code review app. It accepts pasted code or uploaded files, detects the actual technology from code content, warns when the file name and code language do not match, creates a language-specific review, produces a fixed-code draft, generates tests/checklists, and downloads files with the correct extension.
